@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <defs>
+    <linearGradient id="fg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0077b6"/>
+      <stop offset="100%" stop-color="#00b4d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" rx="14" fill="url(#fg1)"/>
+  <g fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="40,190 110,120 160,160 230,90 300,140 360,80"/>
+    <circle cx="110" cy="120" r="7" fill="#ffffff" stroke="none"/>
+    <circle cx="160" cy="160" r="7" fill="#ffffff" stroke="none"/>
+    <circle cx="230" cy="90" r="7" fill="#ffffff" stroke="none"/>
+    <circle cx="300" cy="140" r="7" fill="#ffffff" stroke="none"/>
+  </g>
+  <text x="50%" y="235" text-anchor="middle" font-family="Poppins, sans-serif" font-size="16"
+        font-weight="600" fill="rgba(255,255,255,0.9)">Teen Phone Addiction — EDA</text>
+</svg>
